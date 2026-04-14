@@ -1,0 +1,26 @@
+# credenciais e configurações sensíveis
+credenciais.json
+config.env
+ 
+# imagens geradas pelo programa
+aniversariantes_pagina_*.png
+ 
+# build PyInstaller
+dist/
+build/
+*.spec
+ 
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+ 
+# VSCode
+.vscode/
+ 
+# sistema
+.DS_Store
+Thumbs.db
