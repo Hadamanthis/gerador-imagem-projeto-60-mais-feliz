@@ -54,7 +54,7 @@ pip install pillow gspread google-auth python-dotenv
 
 ## Configuração
 
-Edite o arquivo `config.env`:
+Renomeia o arquivo 'config_test.env' para 'config.env' e edite as seguintes informações:
 
 ```env
 TURMA=segunda                        # segunda ou quarta
